@@ -1,0 +1,15 @@
+{
+    "app":{
+        "cfengine":"lucee@5"
+    },
+    "openbrowser":"false",
+    "web":{
+        "host":"0.0.0.0",
+        "http":{
+            "port":"80"
+        },
+        "rewrites":{
+            "enable":"true"
+        }
+    }
+}

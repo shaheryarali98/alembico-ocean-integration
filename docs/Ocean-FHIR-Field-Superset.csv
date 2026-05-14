@@ -1,0 +1,44 @@
+Category,Ocean Form Field,Auto-Fill?,How It Gets Populated,FHIR Resource + Field,Alembico DB Table.Column,Notes
+Patient Demographics,Surname,YES - works now,FHIR Patient.read,Patient.name.family,patients.last_name,Already auto-filling
+Patient Demographics,First Name,YES - works now,FHIR Patient.read,Patient.name.given[0],patients.first_name,Already auto-filling
+Patient Demographics,Date of Birth,YES - works now,FHIR Patient.read,Patient.birthDate,patients.date_of_birth,Already auto-filling
+Patient Demographics,Gender,YES - works now,FHIR Patient.read,Patient.gender,patients.gender,Already auto-filling
+Patient Demographics,Health Card Number (HCN),YES - works now,FHIR Patient.read,Patient.identifier[type=JHN].value,patients.health_card_number,Already auto-filling
+Patient Demographics,HCN Province,YES - works now,FHIR Patient.read,Patient.address.state,patients.province,Already auto-filling
+Patient Demographics,HCN Version Code,YES - works now,FHIR Patient.read,Patient.extension[hcnVersion].valueString,patients.hcn_version_code,e.g. JK / AB
+Patient Demographics,Mobile Phone,YES - works now,FHIR Patient.read,Patient.telecom[use=mobile].value,patients.phone_mobile,Already auto-filling
+Patient Demographics,Home Phone,YES - works now,FHIR Patient.read,Patient.telecom[use=home].value,patients.phone_home,Already auto-filling
+Patient Demographics,Business Phone,YES - works now,FHIR Patient.read,Patient.telecom[use=work].value,patients.phone_work,
+Patient Demographics,Email,YES - works now,FHIR Patient.read,Patient.telecom[system=email].value,patients.email,Already auto-filling
+Patient Demographics,Address Line 1,YES - works now,FHIR Patient.read,Patient.address.line[0],patients.address_line1,Already auto-filling
+Patient Demographics,Address Line 2,YES - works now,FHIR Patient.read,Patient.address.line[1],patients.address_line2,Optional
+Patient Demographics,City,YES - works now,FHIR Patient.read,Patient.address.city,patients.city,Already auto-filling
+Patient Demographics,Province,YES - works now,FHIR Patient.read,Patient.address.state,patients.province,Already auto-filling
+Patient Demographics,Postal Code,YES - works now,FHIR Patient.read,Patient.address.postalCode,patients.postal_code,Already auto-filling
+Patient Demographics,Preferred Language,YES - works now,FHIR Patient.read,Patient.communication.language.coding.code,patients.preferred_language,e.g. en / fr
+Patient Demographics,Interpreter Required,YES - works now,FHIR Patient.read,Patient.extension[interpreterRequired].valueBoolean,patients.interpreter_needed,true / false
+Clinical Profile,Active Diagnoses / Problem List,PENDING - needs $everything switch,FHIR $everything bundle,Condition.code.text (multiple),patient_diagnoses.display,"Needs Diego to switch site 9723 to $everything. Multiple Condition resources returned."
+Clinical Profile,Current Medications,PENDING - needs $everything switch,FHIR $everything bundle,MedicationStatement.medicationCodeableConcept.text + dosage.text,patient_medications.drug_name + dose + frequency,"Needs $everything. Returns all active MedicationStatement resources."
+Clinical Profile,Allergies,PENDING - needs $everything switch,FHIR $everything bundle,AllergyIntolerance.code.text + reaction.manifestation.coding.display + severity,patient_allergies.allergen + reaction + severity,Needs $everything. Includes reaction and severity.
+Clinical Profile,Family History,PENDING - needs $everything switch,FHIR $everything bundle,FamilyMemberHistory.relationship.coding.display + condition.code.text,patient_family_history.relation + condition,Needs $everything. Includes relation (father/mother/sibling) and condition.
+Referral Content,Reason for Referral,NO - physician enters in Ocean,Physician types inside Ocean referral form,,referral_orders.reason_text,This is free text typed by the physician. Not auto-filled from FHIR.
+Referral Content,Specialty / Service Type,NO - physician selects in Ocean,Physician selects specialist in Ocean Healthmap,ServiceRequest.category.text,referral_orders.specialty,e.g. Cardiology / Respirology / Orthopedics
+Referral Content,Urgency / Priority,NO - physician selects in Ocean,Physician selects in Ocean referral form,ServiceRequest.priority,referral_orders.urgency_flag,Values: routine / urgent / asap / stat
+Referral Content,Diagnosis (structured),PARTIAL - from $everything,Populated from Condition resources in $everything bundle,Condition.code.coding[SNOMED].display,patient_diagnoses.snomed_code + display,Structured FHIR reference via reasonReference
+Referral Content,History Checkboxes (e.g. Chest Pain / High BP / Palpitations),NO - physician checks in Ocean,Physician checks specialty-specific history items in Ocean,,referral_orders.specialty_checklist (JSON),Each specialty has its own checklist. Not from FHIR.
+Referral Content,Requested Tests (e.g. ECG / Echo / Spirometry / X-Ray),NO - physician selects in Ocean,Physician selects from specialty test list in Ocean,,referral_orders.requested_tests,Specialty-specific. Not from FHIR.
+Referral Content,Requested Consultations / Preferred Specialist,NO - physician selects in Ocean,Physician selects specialist preference in Ocean,,referral_orders.preferred_specialist,e.g. First Available / specific physician
+Referral Content,Patient Instructions,NO - physician enters in Ocean,Optional free text entered by physician,,referral_orders.patient_instructions,
+Referral Content,PHI Consent,NO - physician selects in Ocean,Physician confirms PHI disclosure in Ocean,,patient_consent.phi_disclosed,Boolean - was PHI shared with patient consent?
+Referring Provider,Referring Physician Name,FUTURE - from physician session,Logged-in physician profile,Practitioner.name.family + given,physicians.first_name + last_name,Will auto-fill once Alembico physician login is connected
+Referring Provider,CPSO Number,FUTURE - from physician session,Logged-in physician profile,Practitioner.identifier[CPSO].value,physicians.cpso_number,Ontario College of Physicians and Surgeons registration number
+Referring Provider,Clinic Phone,FUTURE - from physician session,Logged-in physician profile,Practitioner.telecom[work phone].value,physicians.phone_clinic,
+Referring Provider,Clinic Fax,FUTURE - from physician session,Logged-in physician profile,Practitioner.telecom[fax].value,physicians.fax_clinic,
+Referring Provider,Clinic Name,FUTURE - from physician session,Practice / organization profile,,practices.name,
+Referring Provider,Clinic Address,FUTURE - from physician session,Practice / organization profile,,practices.address,
+Referring Provider,Referring Provider Specialty,FUTURE - from physician session,Logged-in physician profile,Practitioner.qualification.code.text,physicians.specialty,e.g. General Practitioner / Family Medicine
+Encounter Context,Encounter Date,Populated in token,Issued by Alembico at SMART launch,ServiceRequest.authoredOn,encounters.encounter_date,Sent in fhirContext of token response
+Encounter Context,Encounter Type,Populated in token,Issued by Alembico at SMART launch,Encounter.class.code,encounters.encounter_type,e.g. outpatient / in-person
+Encounter Context,Encounter / Chart ID (POS Referral ID),Populated in token,Sent in fhirContext parameter of token,ServiceRequest.identifier (linked via fhirContext),encounters.id,Ocean stores this and includes it in webhook payload back to Alembico
+Preferred Location,Preferred Clinic / Location,NO - physician selects in Ocean,Physician selects in Ocean Healthmap,,referral_orders.preferred_location_id → health_services,Ocean Healthmap is the UI for specialist/location selection
+Preferred Location,Health Service Category,NO - physician selects in Ocean,Physician selects specialty category in Healthmap,ServiceRequest.category.coding[SNOMED].code,referral_orders.health_service_category,e.g. CARDIOLOGY_SERVICES

@@ -1,0 +1,200 @@
+﻿            "text": "Reason for Referral:"
+          },
+          {
+            "linkId": "rfr",
+            "answer": [
+              {
+                "valueString": "test"
+              }
+            ]
+          },
+          {
+            "linkId": "history",
+            "text": "History:"
+          },
+          {
+            "linkId": "hx",
+            "answer": [
+              {
+                "valueString": "test"
+              }
+            ]
+          },
+          {
+            "linkId": "includeCPP",
+            "text": "Include CPP:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "s__section"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_ncurrent_problems_n",
+            "text": "Current Problems:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "prob"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_npast_medical_histo",
+            "text": "Past Medical History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "pmhx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nfamily_history_n",
+            "text": "Family History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "fhx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nmedications_n",
+            "text": "Medications:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "rx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "allergies",
+            "text": "Allergies:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "allg"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_ntreatments_n",
+            "text": "Treatments:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "tx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nsocial_history_n",
+            "text": "Social History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "soc"
+          },
+          {
+            "linkId": "includeLabs",
+            "text": "Include Labs:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "labs2",
+            "text": "Labs:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "labs"
+          }
+        ]
+      }
+    }
+  ]
+}
+[REFERRAL] Received FHIR message: notify-add-service-request
+GET /dashboard
+GET /dashboard
+GET /dashboard

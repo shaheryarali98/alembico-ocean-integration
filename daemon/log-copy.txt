@@ -1,0 +1,4272 @@
+──────────────────────────────────────────────
+ Alembico ↔ OceanMD Integration Server
+  Local:   http://localhost:3000
+  Network: http://0.0.0.0:3000
+  Base:    https://dev.alembico.com
+──────────────────────────────────────────────
+GET /health
+GET /.well-known/openid-configuration
+GET /.well-known/smart-configuration
+GET /jwks
+GET /fhir/metadata
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=test&redirect_uri=http://localhost&scope=openid
+GET /dashboard
+GET /authorize?response_type=code&client_id=alembico-ocean-client&redirect_uri=https://ocean.cognisantmd.com/sso/callback&scope=openid+fhirUser+launch&state=test123&aud=https://dev.alembico.com/fhir
+[AUTH] Issuing code for patient=patient-1, redirecting to https://ocean.cognisantmd.com/sso/callback
+GET /fhir/metadata
+GET /fhir/.well-known/smart-configuration
+──────────────────────────────────────────────
+ Alembico ↔ OceanMD Integration Server
+  Local:   http://localhost:3000
+  Network: http://0.0.0.0:3000
+  Base:    https://dev.alembico.com
+──────────────────────────────────────────────
+GET /health
+GET /launch/ocean?action=viewMap
+GET /.well-known/smart-configuration
+GET /jwks
+GET /fhir/metadata
+GET /authorize?response_type=code&client_id=alembico-ocean-client&redirect_uri=https://ocean.cognisantmd.com/sso/callback&scope=openid+fhirUser+launch&state=test123&aud=https://dev.alembico.com/fhir
+[AUTH] Issuing code for patient=patient-1, redirecting to https://ocean.cognisantmd.com/sso/callback
+GET /authorize?response_type=code&client_id=alembico-ocean-client&redirect_uri=https://ocean.cognisantmd.com/sso/callback&scope=openid+fhirUser+launch&state=test123
+[AUTH] Issuing code for patient=patient-1, redirecting to https://ocean.cognisantmd.com/sso/callback
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&redirect_uri=https://ocean.cognisantmd.com/sso/callback&scope=openid&state=test
+[AUTH] Issuing code for patient=patient-1, redirecting to https://ocean.cognisantmd.com/sso/callback
+GET /authorize?response_type=code&client_id=alembico-ocean-client&redirect_uri=https://ocean.cognisantmd.com/sso/callback&scope=openid&state=test
+[AUTH] Issuing code for patient=patient-1, redirecting to https://ocean.cognisantmd.com/sso/callback
+GET /fhir
+GET /favicon.ico
+GET /
+GET /dashboard
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=933409004d97&state=1dd0831a88fef&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /dashboard
+──────────────────────────────────────────────
+ Alembico ↔ OceanMD Integration Server
+  Local:   http://localhost:3000
+  Network: http://0.0.0.0:3000
+  Base:    https://dev.alembico.com
+──────────────────────────────────────────────
+GET /.well-known/smart-configuration
+GET /fhir/.well-known/smart-configuration
+GET /.well-known/openid-configuration
+GET /authorize?response_type=code&client_id=alembico-ocean-client&redirect_uri=https://ocean.cognisantmd.com/sso/callback&scope=openid+fhirUser+launch&state=test123&aud=https://dev.alembico.com/fhir
+[AUTH] Issuing code for patient=patient-1, redirecting to https://ocean.cognisantmd.com/sso/callback
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /health
+GET /.well-known/smart-configuration
+GET /.well-known/openid-configuration
+GET /fhir/.well-known/smart-configuration
+GET /jwks
+GET /fhir/metadata
+GET /fhir/Patient/patient-1
+GET /dashboard
+GET /fhir/.well-known/smart-configuration
+GET /.well-known/smart-configuration
+GET /fhir/.well-known/smart-configuration
+GET /.well-known/openid-configuration
+GET /authorize?response_type=code&client_id=alembico-ocean-client&redirect_uri=https://ocean.cognisantmd.com/sso/callback&scope=openid+fhirUser+launch&state=t
+[AUTH] Issuing code for patient=patient-1, redirecting to https://ocean.cognisantmd.com/sso/callback
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /dashboard
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=14bd5ad994fae&state=1d2a67dea1054&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /.well-known/smart-configuration
+GET /.well-known/openid-configuration
+GET /fhir/.well-known/smart-configuration
+GET /jwks
+GET /fhir/.well-known/openid-configuration
+──────────────────────────────────────────────
+ Alembico ↔ OceanMD Integration Server
+  Local:   http://localhost:3000
+  Network: http://0.0.0.0:3000
+  Base:    https://dev.alembico.com
+──────────────────────────────────────────────
+GET /fhir/.well-known/openid-configuration
+GET /fhir/.well-known/openid-configuration
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=389af7c501e3c&state=ac560bb9834a&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+OPTIONS /fhir/Patient/patient-1
+──────────────────────────────────────────────
+ Alembico ↔ OceanMD Integration Server
+  Local:   http://localhost:3000
+  Network: http://0.0.0.0:3000
+  Base:    https://dev.alembico.com
+──────────────────────────────────────────────
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=23171265e3fa5&state=1fc02abeb646a&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /fhir/Patient/patient-1
+GET /
+GET /dashboard
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=360f893d0ce2c&state=1a364a180057d&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+──────────────────────────────────────────────
+ Alembico ↔ OceanMD Integration Server
+  Local:   http://localhost:3000
+  Network: http://0.0.0.0:3000
+  Base:    https://dev.alembico.com
+──────────────────────────────────────────────
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=19b3e2a9fae8b&state=3cf3297772d0d&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=348c969d2d9be&state=b2d4a9b16c6c&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=2fad44e95bee5&state=2465b963a7766&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /api/referrals
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=2fc705196def1&state=94b7f02a347e&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=2294a6c589929&state=8b52570250d1&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=3e1ef095777ca&state=3eee4b96cf500&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /api/referrals
+GET /fhir/Patient/patient-1
+GET /fhir/Patient/
+GET /fhir/
+GET /
+GET /dashboard
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=28e215f6de3a4&state=597d9737beed&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /dashboard
+GET /dashboard
+GET /api/referrals
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=20af34ffa28f8&state=1210a90c8354e&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=3c19248c185ca&state=31778690e8874&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=2f9239baae19e&state=f07717d0ecc2&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=caa5fe949428&state=1430fcd76bfa4&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=975e091ae511&state=3a41e9951ffb7&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=26a8b13a63a8f&state=13a607ee4883e&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=a3a7b02b6b39&state=320d00f206940&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=aa6230ef3632&state=2ae74239500bd&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /api/referrals
+GET /api/referrals
+GET /api/referrals
+GET /fhir/Patient/patient-1
+GET /fhir/Patient/patient-1/$everything
+GET /fhir/$process-messages
+GET /
+GET /dashboard
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=3a0b3ec59aa85&state=2eeafcb12a2f7&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=3079a5863e1a8&state=10e1cea1f5241&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=6f119d3ca7b&state=32722787be5c2&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=1b41e664ddd3b&state=e4d0b12aff5d&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=173eb3d942f90&state=250101dd96246&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /fhir/Patient/patient-1
+GET /fhir/Patient/patient-1/$everything
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=625bb3fb351c&state=877d670b58bc&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=370ce96abc7a6&state=2fdf83cc57f46&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=13ab9167bc75e&state=2c0c785f0afad&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=87b9787a3f30&state=68c4d0baa99a&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /dashboard
+GET /
+GET /dashboard
+GET /dashboard
+GET /dashboard
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=21448ccb86c70&state=606193755ee1&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=1a9356062f8d6&state=2fd4278d563b6&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=24c3afb54b454&state=2b13c0839c34&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+──────────────────────────────────────────────
+ Alembico ↔ OceanMD Integration Server
+  Local:   http://localhost:3000
+  Network: http://0.0.0.0:3000
+  Base:    https://dev.alembico.com
+──────────────────────────────────────────────
+GET /
+GET /dashboard
+GET /login
+POST /login
+GET /dashboard
+GET /.well-known/smart-configuration
+GET /fhir/Patient/patient-1
+GET /dashboard
+GET /login
+GET /robots.txt
+GET /robots.txt
+POST /login
+GET /dashboard
+GET /
+GET /login
+GET /favicon.ico
+GET /
+GET /
+GET /login
+GET /login
+GET /favicon.ico
+GET /favicon.ico
+GET /
+GET /login
+GET /
+GET /
+GET /login
+HEAD /
+HEAD /login
+GET /
+GET /login
+GET /favicon.ico
+POST /login
+GET /login?error=1
+GET /favicon.ico
+GET /
+GET /login
+GET /favicon.ico
+POST /login
+GET /dashboard
+GET /favicon.ico
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=18d6983de499f&state=2159722dfe8fa&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /dashboard
+GET /api/referrals
+GET /health
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=80ca1cdc7748&state=119f90dc8ada9&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=2ab9ec86a1284&state=3a906979b61b7&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=36d8b14fc6a22&state=18ad4922d72a8&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /
+GET /login
+GET /favicon.ico
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=dd66dec55850&state=2d33aa78a0a8e&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=8bcf83614973&state=3a145d60ed632&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=eb488d3c87c4&state=10732ff20faf3&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /
+GET /login
+GET /
+GET /login
+GET /
+GET /login
+GET /
+GET /login
+GET /
+GET /login
+GET /
+GET /login
+GET /
+GET /login
+GET /favicon.ico
+GET /
+GET /login
+GET /favicon.ico
+GET /
+GET /
+GET /
+GET /
+GET /wp-includes/wlwmanifest.xml
+GET /xmlrpc.php?rsd
+GET /
+GET /blog/wp-includes/wlwmanifest.xml
+GET /web/wp-includes/wlwmanifest.xml
+GET /wordpress/wp-includes/wlwmanifest.xml
+GET /website/wp-includes/wlwmanifest.xml
+GET /wp/wp-includes/wlwmanifest.xml
+GET /news/wp-includes/wlwmanifest.xml
+GET /2018/wp-includes/wlwmanifest.xml
+GET /2019/wp-includes/wlwmanifest.xml
+GET /shop/wp-includes/wlwmanifest.xml
+GET /wp1/wp-includes/wlwmanifest.xml
+GET /test/wp-includes/wlwmanifest.xml
+GET /media/wp-includes/wlwmanifest.xml
+GET /wp2/wp-includes/wlwmanifest.xml
+GET /site/wp-includes/wlwmanifest.xml
+GET /cms/wp-includes/wlwmanifest.xml
+GET /sito/wp-includes/wlwmanifest.xml
+GET /robots.txt
+GET /robots.txt
+GET /
+GET /login
+GET /
+GET /
+GET /
+GET /login
+GET /favicon.ico
+GET /robots.txt
+GET /robots.txt
+GET /
+GET /login
+GET /favicon.ico
+GET /
+GET /login
+HEAD /
+HEAD /login
+GET /
+GET /login
+GET /favicon.ico
+GET /.env.development
+──────────────────────────────────────────────
+ Alembico ↔ OceanMD Integration Server
+  Local:   http://localhost:3000
+  Network: http://0.0.0.0:3000
+  Base:    https://dev.alembico.com
+──────────────────────────────────────────────
+HEAD /
+GET /
+GET /login
+POST /login
+GET /dashboard
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=3aebb22eeb370&state=564c33b3eaab&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=2a70531957002&state=142bae2ccff3f&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /dashboard
+GET /dashboard
+GET /dashboard
+GET /api/referrals
+GET /logout
+GET /login
+POST /login
+GET /dashboard
+GET /fhir/Patient/patient-1
+GET /fhir/Patient/patient-1
+GET /fhir/Patient/patient-1
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=352eedb756631&state=e49a5b3fe056&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /dashboard
+GET /api/referrals
+GET /api/referrals
+GET /api/notifications
+POST /fhir/$process-messages
+[REFERRAL] Received FHIR message: add-service-request
+[REFERRAL] New referral 75ccf765-0667-4f79-963c-8a1c6f0b5b2e: Cardiology Services for Jane Doe
+POST /fhir/$process-messages
+[REFERRAL] Received FHIR message: add-service-request
+[REFERRAL] New referral 75ccf765-0667-4f79-963c-8a1c6f0b5b2e: Cardiology Services for Jane Doe
+GET /api/referrals
+GET /fhir/$process-messages
+GET /dashboard
+GET /dashboard
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=3c4fa5490af8c&state=24f952bc1e278&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=e9e612d5eeeb&state=325a765774250&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+POST /fhir/$process-messages
+POST /fhir/$process-messages
+POST /fhir/$process-messages
+POST /fhir/$process-messages
+POST /fhir/$process-messages
+GET /dashboard
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=13ecc673f568c&state=116f0bebc73a9&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /dashboard
+GET /favicon.ico
+GET /dashboard
+GET /api/referrals
+──────────────────────────────────────────────
+ Alembico ↔ OceanMD Integration Server
+  Local:   http://localhost:3000
+  Network: http://0.0.0.0:3000
+  Base:    https://dev.alembico.com
+──────────────────────────────────────────────
+GET /fhir/$process-messages
+──────────────────────────────────────────────
+ Alembico ↔ OceanMD Integration Server
+  Local:   http://localhost:3000
+  Network: http://0.0.0.0:3000
+  Base:    https://dev.alembico.com
+──────────────────────────────────────────────
+──────────────────────────────────────────────
+ Alembico ↔ OceanMD Integration Server
+  Local:   http://localhost:3000
+  Network: http://0.0.0.0:3000
+  Base:    https://dev.alembico.com
+──────────────────────────────────────────────
+GET /dashboard
+GET /login
+POST /login
+GET /dashboard
+GET /dashboard
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=2adc213ac7717&state=18e51d56e91b3&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+GET /authorize?response_type=code&client_id=alembico-ocean-client&aud=https%3A%2F%2Fdev.alembico.com%2Ffhir&scope=launch+online_access+openid+profile+fhirUser+patient%2FPatient.read+patient%2FObservation.read+user%2F*.*&redirect_uri=https%3A%2F%2Ftest.cognisantmd.com%2Fsso%2Fsmart%2Fauth&nonce=1932d4ef68842&state=1d29b7e8d725a&launch
+[AUTH] Issuing code for patient=patient-1, redirecting to https://test.cognisantmd.com/sso/smart/auth
+POST /token
+[TOKEN] Issued tokens for patient=patient-1, user=alembico-user-1
+GET /fhir/.well-known/openid-configuration
+GET /jwks
+GET /fhir/Patient/patient-1
+POST /fhir/$process-messages
+[REFERRAL DEBUG] Raw body: {
+  "resourceType": "Bundle",
+  "id": "9166ba13-23da-4f62-9135-bdad53465f84",
+  "meta": {
+    "lastUpdated": "2026-04-17T13:33:58.433-04:00"
+  },
+  "type": "message",
+  "timestamp": "2026-04-17T13:33:58.433-04:00",
+  "entry": [
+    {
+      "fullUrl": "6a1b4b68-1451-40f7-accc-58c63257cce1",
+      "resource": {
+        "resourceType": "MessageHeader",
+        "id": "6a1b4b68-1451-40f7-accc-58c63257cce1",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-MessageHeader|1.0.1"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://ehealthontario.ca/fhir/StructureDefinition/ext-referral-identifier",
+            "valueIdentifier": {
+              "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-ereferral-reference",
+              "value": "4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+            }
+          }
+        ],
+        "eventCoding": {
+          "system": "https://ehealthontario.ca/fhir/CodeSystem/message-event-code",
+          "code": "notify-add-service-request",
+          "display": "notify-add-service-request"
+        },
+        "destination": [
+          {
+            "name": "TRC Cardiology",
+            "endpoint": "https://dev.alembico.com/fhir/$process-messages",
+            "receiver": {
+              "reference": "urn:uuid:f8ccd765-5e40-493b-8a5f-cddee75f513f"
+            }
+          }
+        ],
+        "sender": {
+          "reference": "urn:uuid:57ad03ee-97f8-42c8-b8e1-4156be23d602"
+        },
+        "author": {
+          "reference": "urn:uuid:57ad03ee-97f8-42c8-b8e1-4156be23d602"
+        },
+        "source": {
+          "name": "Ocean",
+          "endpoint": "https://test.cognisantmd.com/svc/fhir/v1/$process-messages"
+        },
+        "reason": {
+          "text": "Updated"
+        },
+        "focus": [
+          {
+            "reference": "urn:uuid:4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:1a38a36d-f1c2-4332-8a2b-10481cbbdfd4",
+      "resource": {
+        "resourceType": "Patient",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Patient|1.0.1"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "JHN",
+                  "display": "Jurisdictional health number (Canada)"
+                }
+              ],
+              "text": "Personal Health Number"
+            },
+            "system": "https://fhir.infoway-inforoute.ca/NamingSystem/ca-on-patient-hcn",
+            "value": "1234567890"
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "EMR/EHR Medical Record Number"
+            },
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-external-patient-reference",
+            "value": "patient-1"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "text": "ali shaheryar",
+            "family": "shaheryar",
+            "given": [
+              "ali"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "416-555-1234",
+            "use": "home"
+          },
+          {
+            "system": "phone",
+            "value": "416-555-1234",
+            "use": "mobile"
+          },
+          {
+            "system": "email",
+            "value": "shaheryarali446@gmail.com",
+            "use": "home"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1990-01-15",
+        "deceasedBoolean": false,
+        "address": [
+          {
+            "use": "home",
+            "type": "postal",
+            "line": [
+              "123 Main Street"
+            ],
+            "city": "Toronto",
+            "state": "ON",
+            "postalCode": "M5V 1A1"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:f8ccd765-5e40-493b-8a5f-cddee75f513f",
+      "resource": {
+        "resourceType": "PractitionerRole",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-PractitionerRole|1.0.0"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-referral-target-reference",
+            "value": "trc_specialty_clinic-99497979"
+          },
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-site-number",
+            "value": "2757"
+          }
+        ],
+        "active": true,
+        "specialty": [
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "310161006"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "17561000"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "310036006"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "165092007"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "268400002"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "40701008"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "700241009"
+              }
+            ]
+          }
+        ],
+        "location": [
+          {
+            "reference": "urn:uuid:6b3577a2-6049-4ba9-aa66-29a5e9c203a0"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:57ad03ee-97f8-42c8-b8e1-4156be23d602",
+      "resource": {
+        "resourceType": "PractitionerRole",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-PractitionerRole|1.0.0"
+          ]
+        },
+        "active": true,
+        "practitioner": {
+          "reference": "urn:uuid:9c59a02d-2134-4c38-b66e-fde33d1ebc4c"
+        },
+        "code": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "224608005",
+                "display": "Administrator"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "224608005",
+                "display": "Administrator"
+              }
+            ]
+          }
+        ],
+        "location": [
+          {
+            "reference": "urn:uuid:9742cc04-23fc-4d81-88d6-71df5b326a50"
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "fax",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "email",
+            "value": "Shaheryar.Ali@alembico.com",
+            "use": "work"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:9c59a02d-2134-4c38-b66e-fde33d1ebc4c",
+      "resource": {
+        "resourceType": "Practitioner",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Practitioner|1.0.0"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-practitioner-username",
+            "value": "shaheryar97"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "family": "Ali",
+            "given": [
+              "Shaheryar"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "fax",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "email",
+            "value": "Shaheryar.Ali@alembico.com",
+            "use": "work"
+          }
+        ],
+        "address": [
+          {
+            "use": "work",
+            "type": "both",
+            "line": [
+              "1855 Blakesley"
+            ],
+            "city": "Sa",
+            "state": "CA",
+            "postalCode": "78746"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:9742cc04-23fc-4d81-88d6-71df5b326a50",
+      "resource": {
+        "resourceType": "Location",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Location|1.0.1"
+          ]
+        },
+        "status": "active",
+        "mode": "instance",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "fax",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "email",
+            "value": "Shaheryar.Ali@alembico.com",
+            "use": "work"
+          }
+        ],
+        "address": {
+          "use": "work",
+          "type": "physical",
+          "line": [
+            "1855 Blakesley"
+          ],
+          "city": "Sa",
+          "state": "CA",
+          "postalCode": "78746"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:6b3577a2-6049-4ba9-aa66-29a5e9c203a0",
+      "resource": {
+        "resourceType": "Location",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Location|1.0.1"
+          ]
+        },
+        "status": "active",
+        "mode": "instance",
+        "address": {
+          "use": "work",
+          "type": "physical",
+          "line": [
+            "156 Front St W"
+          ],
+          "city": "Toronto",
+          "state": "ON",
+          "postalCode": "M5J 2L7"
+        },
+        "position": {
+          "longitude": -79.3843002319336,
+          "latitude": 43.64528274536133
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:269f2007-ed9b-478a-8326-94c0c1a3475a",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-DocumentReference|1.0.0"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-ereferral-reference",
+            "value": "4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+          }
+        ],
+        "status": "current",
+        "date": "2026-04-17T13:33:57.944-04:00",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "url": "https://test.cognisantmd.com/svc/fhir/v1/ServiceRequest/4d83ddab-e7bc-4e10-a7d0-4c97de8faccc/$letter",
+              "title": "ali shaheryar-alembicoalembico-2026-04-17.pdf",
+              "creation": "2026-04-17T13:33:57-04:00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:4d83ddab-e7bc-4e10-a7d0-4c97de8faccc",
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-ServiceRequest|1.0.1"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-ereferral-reference",
+            "value": "4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+          }
+        ],
+        "status": "active",
+        "intent": "proposal",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "310036006",
+                "display": "CARDIOLOGY_SERVICES"
+              }
+            ]
+          }
+        ],
+        "priority": "routine",
+        "subject": {
+          "reference": "urn:uuid:1a38a36d-f1c2-4332-8a2b-10481cbbdfd4"
+        },
+        "authoredOn": "2026-04-17T13:33:57-04:00",
+        "requester": {
+          "reference": "urn:uuid:57ad03ee-97f8-42c8-b8e1-4156be23d602"
+        },
+        "performer": [
+          {
+            "reference": "urn:uuid:f8ccd765-5e40-493b-8a5f-cddee75f513f"
+          }
+        ],
+        "supportingInfo": [
+          {
+            "reference": "urn:uuid:269f2007-ed9b-478a-8326-94c0c1a3475a"
+          },
+          {
+            "reference": "urn:uuid:79b96cbb-f1df-43a8-90ec-b7cc236b722c"
+          }
+        ],
+        "note": [
+          {
+            "authorReference": {
+              "reference": "urn:uuid:9c59a02d-2134-4c38-b66e-fde33d1ebc4c"
+            },
+            "time": "2026-04-17T13:33:57-04:00",
+            "text": "<b>Reason for Referral:</b> Test<br><b>History: </b>Test&nbsp;"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:79b96cbb-f1df-43a8-90ec-b7cc236b722c",
+      "resource": {
+        "resourceType": "QuestionnaireResponse",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-QuestionnaireResponse|1.0.0"
+          ]
+        },
+        "identifier": {
+          "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-form-reference",
+          "value": "quickReferral"
+        },
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:1a38a36d-f1c2-4332-8a2b-10481cbbdfd4"
+        },
+        "author": {
+          "reference": "urn:uuid:9c59a02d-2134-4c38-b66e-fde33d1ebc4c"
+        },
+        "item": [
+          {
+            "linkId": "__section"
+          },
+          {
+            "linkId": "s"
+          },
+          {
+            "linkId": "reason_for_referral",
+            "text": "Reason for Referral:"
+          },
+          {
+            "linkId": "rfr",
+            "answer": [
+              {
+                "valueString": "test"
+              }
+            ]
+          },
+          {
+            "linkId": "history",
+            "text": "History:"
+          },
+          {
+            "linkId": "hx",
+            "answer": [
+              {
+                "valueString": "test"
+              }
+            ]
+          },
+          {
+            "linkId": "includeCPP",
+            "text": "Include CPP:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "s__section"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_ncurrent_problems_n",
+            "text": "Current Problems:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "prob"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_npast_medical_histo",
+            "text": "Past Medical History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "pmhx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nfamily_history_n",
+            "text": "Family History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "fhx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nmedications_n",
+            "text": "Medications:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "rx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "allergies",
+            "text": "Allergies:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "allg"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_ntreatments_n",
+            "text": "Treatments:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "tx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nsocial_history_n",
+            "text": "Social History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "soc"
+          },
+          {
+            "linkId": "includeLabs",
+            "text": "Include Labs:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "labs2",
+            "text": "Labs:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "labs"
+          }
+        ]
+      }
+    }
+  ]
+}
+[REFERRAL] Received FHIR message: notify-add-service-request
+POST /fhir/$process-messages
+[REFERRAL DEBUG] Raw body: {
+  "resourceType": "Bundle",
+  "id": "a4b362e2-15b4-40b8-9410-a505c2a55871",
+  "meta": {
+    "lastUpdated": "2026-04-17T13:33:59.667-04:00"
+  },
+  "type": "message",
+  "timestamp": "2026-04-17T13:33:59.667-04:00",
+  "entry": [
+    {
+      "fullUrl": "baace728-0fc1-4920-8b44-3ff40e0bf78c",
+      "resource": {
+        "resourceType": "MessageHeader",
+        "id": "baace728-0fc1-4920-8b44-3ff40e0bf78c",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-MessageHeader|1.0.1"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://ehealthontario.ca/fhir/StructureDefinition/ext-referral-identifier",
+            "valueIdentifier": {
+              "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-ereferral-reference",
+              "value": "4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+            }
+          }
+        ],
+        "eventCoding": {
+          "system": "https://ehealthontario.ca/fhir/CodeSystem/message-event-code",
+          "code": "notify-add-service-request",
+          "display": "notify-add-service-request"
+        },
+        "destination": [
+          {
+            "name": "TRC Cardiology",
+            "endpoint": "https://dev.alembico.com/fhir/$process-messages",
+            "receiver": {
+              "reference": "urn:uuid:d441fa82-eb81-4055-bd67-5d1185de1243"
+            }
+          }
+        ],
+        "sender": {
+          "reference": "urn:uuid:e0046e58-edf6-4d50-b009-2c3421a91c07"
+        },
+        "author": {
+          "reference": "urn:uuid:e0046e58-edf6-4d50-b009-2c3421a91c07"
+        },
+        "source": {
+          "name": "Ocean",
+          "endpoint": "https://test.cognisantmd.com/svc/fhir/v1/$process-messages"
+        },
+        "reason": {
+          "text": "Updated"
+        },
+        "focus": [
+          {
+            "reference": "urn:uuid:4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:2e070572-160c-455e-97c4-329c1a8df717",
+      "resource": {
+        "resourceType": "Patient",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Patient|1.0.1"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "JHN",
+                  "display": "Jurisdictional health number (Canada)"
+                }
+              ],
+              "text": "Personal Health Number"
+            },
+            "system": "https://fhir.infoway-inforoute.ca/NamingSystem/ca-on-patient-hcn",
+            "value": "1234567890"
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "EMR/EHR Medical Record Number"
+            },
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-external-patient-reference",
+            "value": "patient-1"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "text": "ali shaheryar",
+            "family": "shaheryar",
+            "given": [
+              "ali"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "416-555-1234",
+            "use": "home"
+          },
+          {
+            "system": "phone",
+            "value": "416-555-1234",
+            "use": "mobile"
+          },
+          {
+            "system": "email",
+            "value": "shaheryarali446@gmail.com",
+            "use": "home"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1990-01-15",
+        "deceasedBoolean": false,
+        "address": [
+          {
+            "use": "home",
+            "type": "postal",
+            "line": [
+              "123 Main Street"
+            ],
+            "city": "Toronto",
+            "state": "ON",
+            "postalCode": "M5V 1A1"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:d441fa82-eb81-4055-bd67-5d1185de1243",
+      "resource": {
+        "resourceType": "PractitionerRole",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-PractitionerRole|1.0.0"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-referral-target-reference",
+            "value": "trc_specialty_clinic-99497979"
+          },
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-site-number",
+            "value": "2757"
+          }
+        ],
+        "active": true,
+        "specialty": [
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "310161006"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "17561000"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "310036006"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "165092007"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "268400002"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "40701008"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "700241009"
+              }
+            ]
+          }
+        ],
+        "location": [
+          {
+            "reference": "urn:uuid:6783827a-db5c-4b43-9e4c-a6ac2b10097a"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:e0046e58-edf6-4d50-b009-2c3421a91c07",
+      "resource": {
+        "resourceType": "PractitionerRole",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-PractitionerRole|1.0.0"
+          ]
+        },
+        "active": true,
+        "practitioner": {
+          "reference": "urn:uuid:7690dd28-971d-4f04-8201-e9e0034c5ce0"
+        },
+        "code": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "224608005",
+                "display": "Administrator"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "224608005",
+                "display": "Administrator"
+              }
+            ]
+          }
+        ],
+        "location": [
+          {
+            "reference": "urn:uuid:1c787747-6bb6-415e-8bc4-5af7d871c125"
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "fax",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "email",
+            "value": "Shaheryar.Ali@alembico.com",
+            "use": "work"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7690dd28-971d-4f04-8201-e9e0034c5ce0",
+      "resource": {
+        "resourceType": "Practitioner",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Practitioner|1.0.0"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-practitioner-username",
+            "value": "shaheryar97"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "family": "Ali",
+            "given": [
+              "Shaheryar"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "fax",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "email",
+            "value": "Shaheryar.Ali@alembico.com",
+            "use": "work"
+          }
+        ],
+        "address": [
+          {
+            "use": "work",
+            "type": "both",
+            "line": [
+              "1855 Blakesley"
+            ],
+            "city": "Sa",
+            "state": "CA",
+            "postalCode": "78746"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:1c787747-6bb6-415e-8bc4-5af7d871c125",
+      "resource": {
+        "resourceType": "Location",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Location|1.0.1"
+          ]
+        },
+        "status": "active",
+        "mode": "instance",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "fax",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "email",
+            "value": "Shaheryar.Ali@alembico.com",
+            "use": "work"
+          }
+        ],
+        "address": {
+          "use": "work",
+          "type": "physical",
+          "line": [
+            "1855 Blakesley"
+          ],
+          "city": "Sa",
+          "state": "CA",
+          "postalCode": "78746"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:6783827a-db5c-4b43-9e4c-a6ac2b10097a",
+      "resource": {
+        "resourceType": "Location",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Location|1.0.1"
+          ]
+        },
+        "status": "active",
+        "mode": "instance",
+        "address": {
+          "use": "work",
+          "type": "physical",
+          "line": [
+            "156 Front St W"
+          ],
+          "city": "Toronto",
+          "state": "ON",
+          "postalCode": "M5J 2L7"
+        },
+        "position": {
+          "longitude": -79.3843002319336,
+          "latitude": 43.64528274536133
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:371cd4a0-fd1c-46fa-8240-f6a169ea6a59",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-DocumentReference|1.0.0"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-ereferral-reference",
+            "value": "4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+          }
+        ],
+        "status": "current",
+        "date": "2026-04-17T13:33:57.944-04:00",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "url": "https://test.cognisantmd.com/svc/fhir/v1/ServiceRequest/4d83ddab-e7bc-4e10-a7d0-4c97de8faccc/$letter",
+              "title": "ali shaheryar-alembicoalembico-2026-04-17.pdf",
+              "creation": "2026-04-17T13:33:57-04:00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:4d83ddab-e7bc-4e10-a7d0-4c97de8faccc",
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-ServiceRequest|1.0.1"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-ereferral-reference",
+            "value": "4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+          }
+        ],
+        "status": "active",
+        "intent": "proposal",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "310036006",
+                "display": "CARDIOLOGY_SERVICES"
+              }
+            ]
+          }
+        ],
+        "priority": "routine",
+        "subject": {
+          "reference": "urn:uuid:2e070572-160c-455e-97c4-329c1a8df717"
+        },
+        "authoredOn": "2026-04-17T13:33:57-04:00",
+        "requester": {
+          "reference": "urn:uuid:e0046e58-edf6-4d50-b009-2c3421a91c07"
+        },
+        "performer": [
+          {
+            "reference": "urn:uuid:d441fa82-eb81-4055-bd67-5d1185de1243"
+          }
+        ],
+        "supportingInfo": [
+          {
+            "reference": "urn:uuid:371cd4a0-fd1c-46fa-8240-f6a169ea6a59"
+          },
+          {
+            "reference": "urn:uuid:b637874c-6626-4c9b-8655-bc6129fcd8fe"
+          }
+        ],
+        "note": [
+          {
+            "authorReference": {
+              "reference": "urn:uuid:7690dd28-971d-4f04-8201-e9e0034c5ce0"
+            },
+            "time": "2026-04-17T13:33:57-04:00",
+            "text": "<b>Reason for Referral:</b> Test<br><b>History: </b>Test&nbsp;"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:b637874c-6626-4c9b-8655-bc6129fcd8fe",
+      "resource": {
+        "resourceType": "QuestionnaireResponse",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-QuestionnaireResponse|1.0.0"
+          ]
+        },
+        "identifier": {
+          "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-form-reference",
+          "value": "quickReferral"
+        },
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:2e070572-160c-455e-97c4-329c1a8df717"
+        },
+        "author": {
+          "reference": "urn:uuid:7690dd28-971d-4f04-8201-e9e0034c5ce0"
+        },
+        "item": [
+          {
+            "linkId": "__section"
+          },
+          {
+            "linkId": "s"
+          },
+          {
+            "linkId": "reason_for_referral",
+            "text": "Reason for Referral:"
+          },
+          {
+            "linkId": "rfr",
+            "answer": [
+              {
+                "valueString": "test"
+              }
+            ]
+          },
+          {
+            "linkId": "history",
+            "text": "History:"
+          },
+          {
+            "linkId": "hx",
+            "answer": [
+              {
+                "valueString": "test"
+              }
+            ]
+          },
+          {
+            "linkId": "includeCPP",
+            "text": "Include CPP:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "s__section"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_ncurrent_problems_n",
+            "text": "Current Problems:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "prob"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_npast_medical_histo",
+            "text": "Past Medical History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "pmhx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nfamily_history_n",
+            "text": "Family History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "fhx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nmedications_n",
+            "text": "Medications:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "rx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "allergies",
+            "text": "Allergies:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "allg"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_ntreatments_n",
+            "text": "Treatments:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "tx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nsocial_history_n",
+            "text": "Social History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "soc"
+          },
+          {
+            "linkId": "includeLabs",
+            "text": "Include Labs:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "labs2",
+            "text": "Labs:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "labs"
+          }
+        ]
+      }
+    }
+  ]
+}
+[REFERRAL] Received FHIR message: notify-add-service-request
+POST /fhir/$process-messages
+[REFERRAL DEBUG] Raw body: {
+  "resourceType": "Bundle",
+  "id": "b3e2cefc-df1b-4353-b203-0675a27a9877",
+  "meta": {
+    "lastUpdated": "2026-04-17T13:34:01.837-04:00"
+  },
+  "type": "message",
+  "timestamp": "2026-04-17T13:34:01.837-04:00",
+  "entry": [
+    {
+      "fullUrl": "87f8c0af-f9f3-4642-ae30-50f44d8e39fe",
+      "resource": {
+        "resourceType": "MessageHeader",
+        "id": "87f8c0af-f9f3-4642-ae30-50f44d8e39fe",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-MessageHeader|1.0.1"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://ehealthontario.ca/fhir/StructureDefinition/ext-referral-identifier",
+            "valueIdentifier": {
+              "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-ereferral-reference",
+              "value": "4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+            }
+          }
+        ],
+        "eventCoding": {
+          "system": "https://ehealthontario.ca/fhir/CodeSystem/message-event-code",
+          "code": "notify-add-service-request",
+          "display": "notify-add-service-request"
+        },
+        "destination": [
+          {
+            "name": "TRC Cardiology",
+            "endpoint": "https://dev.alembico.com/fhir/$process-messages",
+            "receiver": {
+              "reference": "urn:uuid:d1a5c0cb-ca21-4db9-b89e-e28ebde254fe"
+            }
+          }
+        ],
+        "sender": {
+          "reference": "urn:uuid:6e16d22c-5ba4-40aa-9e9e-e738ab9dc264"
+        },
+        "author": {
+          "reference": "urn:uuid:6e16d22c-5ba4-40aa-9e9e-e738ab9dc264"
+        },
+        "source": {
+          "name": "Ocean",
+          "endpoint": "https://test.cognisantmd.com/svc/fhir/v1/$process-messages"
+        },
+        "reason": {
+          "text": "Updated"
+        },
+        "focus": [
+          {
+            "reference": "urn:uuid:4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:10cd1ced-30e5-4a05-baab-c345174742b5",
+      "resource": {
+        "resourceType": "Patient",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Patient|1.0.1"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "JHN",
+                  "display": "Jurisdictional health number (Canada)"
+                }
+              ],
+              "text": "Personal Health Number"
+            },
+            "system": "https://fhir.infoway-inforoute.ca/NamingSystem/ca-on-patient-hcn",
+            "value": "1234567890"
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "EMR/EHR Medical Record Number"
+            },
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-external-patient-reference",
+            "value": "patient-1"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "text": "ali shaheryar",
+            "family": "shaheryar",
+            "given": [
+              "ali"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "416-555-1234",
+            "use": "home"
+          },
+          {
+            "system": "phone",
+            "value": "416-555-1234",
+            "use": "mobile"
+          },
+          {
+            "system": "email",
+            "value": "shaheryarali446@gmail.com",
+            "use": "home"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1990-01-15",
+        "deceasedBoolean": false,
+        "address": [
+          {
+            "use": "home",
+            "type": "postal",
+            "line": [
+              "123 Main Street"
+            ],
+            "city": "Toronto",
+            "state": "ON",
+            "postalCode": "M5V 1A1"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:d1a5c0cb-ca21-4db9-b89e-e28ebde254fe",
+      "resource": {
+        "resourceType": "PractitionerRole",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-PractitionerRole|1.0.0"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-referral-target-reference",
+            "value": "trc_specialty_clinic-99497979"
+          },
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-site-number",
+            "value": "2757"
+          }
+        ],
+        "active": true,
+        "specialty": [
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "310161006"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "17561000"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "310036006"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "165092007"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "268400002"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "40701008"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "700241009"
+              }
+            ]
+          }
+        ],
+        "location": [
+          {
+            "reference": "urn:uuid:dd63072e-1575-4c65-9229-45a72e38c32b"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:6e16d22c-5ba4-40aa-9e9e-e738ab9dc264",
+      "resource": {
+        "resourceType": "PractitionerRole",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-PractitionerRole|1.0.0"
+          ]
+        },
+        "active": true,
+        "practitioner": {
+          "reference": "urn:uuid:db4ad612-f7e9-4cdc-8435-0a8beee7799d"
+        },
+        "code": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "224608005",
+                "display": "Administrator"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "224608005",
+                "display": "Administrator"
+              }
+            ]
+          }
+        ],
+        "location": [
+          {
+            "reference": "urn:uuid:31adf9d8-d276-40b9-acb0-f5d2dd8277a8"
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "fax",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "email",
+            "value": "Shaheryar.Ali@alembico.com",
+            "use": "work"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:db4ad612-f7e9-4cdc-8435-0a8beee7799d",
+      "resource": {
+        "resourceType": "Practitioner",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Practitioner|1.0.0"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-practitioner-username",
+            "value": "shaheryar97"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "family": "Ali",
+            "given": [
+              "Shaheryar"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "fax",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "email",
+            "value": "Shaheryar.Ali@alembico.com",
+            "use": "work"
+          }
+        ],
+        "address": [
+          {
+            "use": "work",
+            "type": "both",
+            "line": [
+              "1855 Blakesley"
+            ],
+            "city": "Sa",
+            "state": "CA",
+            "postalCode": "78746"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:31adf9d8-d276-40b9-acb0-f5d2dd8277a8",
+      "resource": {
+        "resourceType": "Location",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Location|1.0.1"
+          ]
+        },
+        "status": "active",
+        "mode": "instance",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "fax",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "email",
+            "value": "Shaheryar.Ali@alembico.com",
+            "use": "work"
+          }
+        ],
+        "address": {
+          "use": "work",
+          "type": "physical",
+          "line": [
+            "1855 Blakesley"
+          ],
+          "city": "Sa",
+          "state": "CA",
+          "postalCode": "78746"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:dd63072e-1575-4c65-9229-45a72e38c32b",
+      "resource": {
+        "resourceType": "Location",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Location|1.0.1"
+          ]
+        },
+        "status": "active",
+        "mode": "instance",
+        "address": {
+          "use": "work",
+          "type": "physical",
+          "line": [
+            "156 Front St W"
+          ],
+          "city": "Toronto",
+          "state": "ON",
+          "postalCode": "M5J 2L7"
+        },
+        "position": {
+          "longitude": -79.3843002319336,
+          "latitude": 43.64528274536133
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:2eee7aea-ef22-4d57-9686-1b4f7d619c6c",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-DocumentReference|1.0.0"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-ereferral-reference",
+            "value": "4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+          }
+        ],
+        "status": "current",
+        "date": "2026-04-17T13:33:57.944-04:00",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "url": "https://test.cognisantmd.com/svc/fhir/v1/ServiceRequest/4d83ddab-e7bc-4e10-a7d0-4c97de8faccc/$letter",
+              "title": "ali shaheryar-alembicoalembico-2026-04-17.pdf",
+              "creation": "2026-04-17T13:33:57-04:00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:4d83ddab-e7bc-4e10-a7d0-4c97de8faccc",
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-ServiceRequest|1.0.1"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-ereferral-reference",
+            "value": "4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+          }
+        ],
+        "status": "active",
+        "intent": "proposal",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "310036006",
+                "display": "CARDIOLOGY_SERVICES"
+              }
+            ]
+          }
+        ],
+        "priority": "routine",
+        "subject": {
+          "reference": "urn:uuid:10cd1ced-30e5-4a05-baab-c345174742b5"
+        },
+        "authoredOn": "2026-04-17T13:33:57-04:00",
+        "requester": {
+          "reference": "urn:uuid:6e16d22c-5ba4-40aa-9e9e-e738ab9dc264"
+        },
+        "performer": [
+          {
+            "reference": "urn:uuid:d1a5c0cb-ca21-4db9-b89e-e28ebde254fe"
+          }
+        ],
+        "supportingInfo": [
+          {
+            "reference": "urn:uuid:2eee7aea-ef22-4d57-9686-1b4f7d619c6c"
+          },
+          {
+            "reference": "urn:uuid:c7d1ab1f-2a94-405b-b695-c21f3853c796"
+          }
+        ],
+        "note": [
+          {
+            "authorReference": {
+              "reference": "urn:uuid:db4ad612-f7e9-4cdc-8435-0a8beee7799d"
+            },
+            "time": "2026-04-17T13:33:57-04:00",
+            "text": "<b>Reason for Referral:</b> Test<br><b>History: </b>Test&nbsp;"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:c7d1ab1f-2a94-405b-b695-c21f3853c796",
+      "resource": {
+        "resourceType": "QuestionnaireResponse",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-QuestionnaireResponse|1.0.0"
+          ]
+        },
+        "identifier": {
+          "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-form-reference",
+          "value": "quickReferral"
+        },
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:10cd1ced-30e5-4a05-baab-c345174742b5"
+        },
+        "author": {
+          "reference": "urn:uuid:db4ad612-f7e9-4cdc-8435-0a8beee7799d"
+        },
+        "item": [
+          {
+            "linkId": "__section"
+          },
+          {
+            "linkId": "s"
+          },
+          {
+            "linkId": "reason_for_referral",
+            "text": "Reason for Referral:"
+          },
+          {
+            "linkId": "rfr",
+            "answer": [
+              {
+                "valueString": "test"
+              }
+            ]
+          },
+          {
+            "linkId": "history",
+            "text": "History:"
+          },
+          {
+            "linkId": "hx",
+            "answer": [
+              {
+                "valueString": "test"
+              }
+            ]
+          },
+          {
+            "linkId": "includeCPP",
+            "text": "Include CPP:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "s__section"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_ncurrent_problems_n",
+            "text": "Current Problems:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "prob"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_npast_medical_histo",
+            "text": "Past Medical History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "pmhx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nfamily_history_n",
+            "text": "Family History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "fhx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nmedications_n",
+            "text": "Medications:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "rx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "allergies",
+            "text": "Allergies:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "allg"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_ntreatments_n",
+            "text": "Treatments:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "tx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nsocial_history_n",
+            "text": "Social History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "soc"
+          },
+          {
+            "linkId": "includeLabs",
+            "text": "Include Labs:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "labs2",
+            "text": "Labs:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "labs"
+          }
+        ]
+      }
+    }
+  ]
+}
+[REFERRAL] Received FHIR message: notify-add-service-request
+POST /fhir/$process-messages
+[REFERRAL DEBUG] Raw body: {
+  "resourceType": "Bundle",
+  "id": "122b4aeb-776f-42c7-8127-1280de4d448b",
+  "meta": {
+    "lastUpdated": "2026-04-17T13:34:06.026-04:00"
+  },
+  "type": "message",
+  "timestamp": "2026-04-17T13:34:06.026-04:00",
+  "entry": [
+    {
+      "fullUrl": "91006bfa-fa76-4b05-a980-20510c605760",
+      "resource": {
+        "resourceType": "MessageHeader",
+        "id": "91006bfa-fa76-4b05-a980-20510c605760",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-MessageHeader|1.0.1"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://ehealthontario.ca/fhir/StructureDefinition/ext-referral-identifier",
+            "valueIdentifier": {
+              "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-ereferral-reference",
+              "value": "4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+            }
+          }
+        ],
+        "eventCoding": {
+          "system": "https://ehealthontario.ca/fhir/CodeSystem/message-event-code",
+          "code": "notify-add-service-request",
+          "display": "notify-add-service-request"
+        },
+        "destination": [
+          {
+            "name": "TRC Cardiology",
+            "endpoint": "https://dev.alembico.com/fhir/$process-messages",
+            "receiver": {
+              "reference": "urn:uuid:4ee03c6b-9001-4d9b-a4a9-e8076e3f6ed0"
+            }
+          }
+        ],
+        "sender": {
+          "reference": "urn:uuid:2698eefa-0dfb-48ac-afcf-5b31aa2885a6"
+        },
+        "author": {
+          "reference": "urn:uuid:2698eefa-0dfb-48ac-afcf-5b31aa2885a6"
+        },
+        "source": {
+          "name": "Ocean",
+          "endpoint": "https://test.cognisantmd.com/svc/fhir/v1/$process-messages"
+        },
+        "reason": {
+          "text": "Updated"
+        },
+        "focus": [
+          {
+            "reference": "urn:uuid:4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:237e37c8-5038-4fd2-9d30-b628c6ba12ad",
+      "resource": {
+        "resourceType": "Patient",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Patient|1.0.1"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "JHN",
+                  "display": "Jurisdictional health number (Canada)"
+                }
+              ],
+              "text": "Personal Health Number"
+            },
+            "system": "https://fhir.infoway-inforoute.ca/NamingSystem/ca-on-patient-hcn",
+            "value": "1234567890"
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "EMR/EHR Medical Record Number"
+            },
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-external-patient-reference",
+            "value": "patient-1"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "text": "ali shaheryar",
+            "family": "shaheryar",
+            "given": [
+              "ali"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "416-555-1234",
+            "use": "home"
+          },
+          {
+            "system": "phone",
+            "value": "416-555-1234",
+            "use": "mobile"
+          },
+          {
+            "system": "email",
+            "value": "shaheryarali446@gmail.com",
+            "use": "home"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1990-01-15",
+        "deceasedBoolean": false,
+        "address": [
+          {
+            "use": "home",
+            "type": "postal",
+            "line": [
+              "123 Main Street"
+            ],
+            "city": "Toronto",
+            "state": "ON",
+            "postalCode": "M5V 1A1"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:4ee03c6b-9001-4d9b-a4a9-e8076e3f6ed0",
+      "resource": {
+        "resourceType": "PractitionerRole",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-PractitionerRole|1.0.0"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-referral-target-reference",
+            "value": "trc_specialty_clinic-99497979"
+          },
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-site-number",
+            "value": "2757"
+          }
+        ],
+        "active": true,
+        "specialty": [
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "310161006"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "17561000"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "310036006"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "165092007"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "268400002"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "40701008"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "700241009"
+              }
+            ]
+          }
+        ],
+        "location": [
+          {
+            "reference": "urn:uuid:89e118ff-7854-4cfd-9c99-215f99a9367c"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:2698eefa-0dfb-48ac-afcf-5b31aa2885a6",
+      "resource": {
+        "resourceType": "PractitionerRole",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-PractitionerRole|1.0.0"
+          ]
+        },
+        "active": true,
+        "practitioner": {
+          "reference": "urn:uuid:865b0cdf-d9c8-4a5d-b09a-c7bc729a70f5"
+        },
+        "code": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "224608005",
+                "display": "Administrator"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "224608005",
+                "display": "Administrator"
+              }
+            ]
+          }
+        ],
+        "location": [
+          {
+            "reference": "urn:uuid:4e8b3c65-6ecc-4ffe-b48d-62453fbc9fa8"
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "fax",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "email",
+            "value": "Shaheryar.Ali@alembico.com",
+            "use": "work"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:865b0cdf-d9c8-4a5d-b09a-c7bc729a70f5",
+      "resource": {
+        "resourceType": "Practitioner",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Practitioner|1.0.0"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-practitioner-username",
+            "value": "shaheryar97"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "family": "Ali",
+            "given": [
+              "Shaheryar"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "fax",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "email",
+            "value": "Shaheryar.Ali@alembico.com",
+            "use": "work"
+          }
+        ],
+        "address": [
+          {
+            "use": "work",
+            "type": "both",
+            "line": [
+              "1855 Blakesley"
+            ],
+            "city": "Sa",
+            "state": "CA",
+            "postalCode": "78746"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:4e8b3c65-6ecc-4ffe-b48d-62453fbc9fa8",
+      "resource": {
+        "resourceType": "Location",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Location|1.0.1"
+          ]
+        },
+        "status": "active",
+        "mode": "instance",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "fax",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "email",
+            "value": "Shaheryar.Ali@alembico.com",
+            "use": "work"
+          }
+        ],
+        "address": {
+          "use": "work",
+          "type": "physical",
+          "line": [
+            "1855 Blakesley"
+          ],
+          "city": "Sa",
+          "state": "CA",
+          "postalCode": "78746"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:89e118ff-7854-4cfd-9c99-215f99a9367c",
+      "resource": {
+        "resourceType": "Location",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Location|1.0.1"
+          ]
+        },
+        "status": "active",
+        "mode": "instance",
+        "address": {
+          "use": "work",
+          "type": "physical",
+          "line": [
+            "156 Front St W"
+          ],
+          "city": "Toronto",
+          "state": "ON",
+          "postalCode": "M5J 2L7"
+        },
+        "position": {
+          "longitude": -79.3843002319336,
+          "latitude": 43.64528274536133
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:38dafd05-50fd-4107-800d-4376cf027011",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-DocumentReference|1.0.0"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-ereferral-reference",
+            "value": "4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+          }
+        ],
+        "status": "current",
+        "date": "2026-04-17T13:33:57.944-04:00",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "url": "https://test.cognisantmd.com/svc/fhir/v1/ServiceRequest/4d83ddab-e7bc-4e10-a7d0-4c97de8faccc/$letter",
+              "title": "ali shaheryar-alembicoalembico-2026-04-17.pdf",
+              "creation": "2026-04-17T13:33:57-04:00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:4d83ddab-e7bc-4e10-a7d0-4c97de8faccc",
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-ServiceRequest|1.0.1"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-ereferral-reference",
+            "value": "4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+          }
+        ],
+        "status": "active",
+        "intent": "proposal",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "310036006",
+                "display": "CARDIOLOGY_SERVICES"
+              }
+            ]
+          }
+        ],
+        "priority": "routine",
+        "subject": {
+          "reference": "urn:uuid:237e37c8-5038-4fd2-9d30-b628c6ba12ad"
+        },
+        "authoredOn": "2026-04-17T13:33:57-04:00",
+        "requester": {
+          "reference": "urn:uuid:2698eefa-0dfb-48ac-afcf-5b31aa2885a6"
+        },
+        "performer": [
+          {
+            "reference": "urn:uuid:4ee03c6b-9001-4d9b-a4a9-e8076e3f6ed0"
+          }
+        ],
+        "supportingInfo": [
+          {
+            "reference": "urn:uuid:38dafd05-50fd-4107-800d-4376cf027011"
+          },
+          {
+            "reference": "urn:uuid:9ce66764-23df-4ab2-92b3-a8f5cf7175c3"
+          }
+        ],
+        "note": [
+          {
+            "authorReference": {
+              "reference": "urn:uuid:865b0cdf-d9c8-4a5d-b09a-c7bc729a70f5"
+            },
+            "time": "2026-04-17T13:33:57-04:00",
+            "text": "<b>Reason for Referral:</b> Test<br><b>History: </b>Test&nbsp;"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:9ce66764-23df-4ab2-92b3-a8f5cf7175c3",
+      "resource": {
+        "resourceType": "QuestionnaireResponse",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-QuestionnaireResponse|1.0.0"
+          ]
+        },
+        "identifier": {
+          "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-form-reference",
+          "value": "quickReferral"
+        },
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:237e37c8-5038-4fd2-9d30-b628c6ba12ad"
+        },
+        "author": {
+          "reference": "urn:uuid:865b0cdf-d9c8-4a5d-b09a-c7bc729a70f5"
+        },
+        "item": [
+          {
+            "linkId": "__section"
+          },
+          {
+            "linkId": "s"
+          },
+          {
+            "linkId": "reason_for_referral",
+            "text": "Reason for Referral:"
+          },
+          {
+            "linkId": "rfr",
+            "answer": [
+              {
+                "valueString": "test"
+              }
+            ]
+          },
+          {
+            "linkId": "history",
+            "text": "History:"
+          },
+          {
+            "linkId": "hx",
+            "answer": [
+              {
+                "valueString": "test"
+              }
+            ]
+          },
+          {
+            "linkId": "includeCPP",
+            "text": "Include CPP:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "s__section"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_ncurrent_problems_n",
+            "text": "Current Problems:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "prob"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_npast_medical_histo",
+            "text": "Past Medical History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "pmhx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nfamily_history_n",
+            "text": "Family History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "fhx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nmedications_n",
+            "text": "Medications:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "rx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "allergies",
+            "text": "Allergies:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "allg"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_ntreatments_n",
+            "text": "Treatments:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "tx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nsocial_history_n",
+            "text": "Social History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "soc"
+          },
+          {
+            "linkId": "includeLabs",
+            "text": "Include Labs:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "labs2",
+            "text": "Labs:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "labs"
+          }
+        ]
+      }
+    }
+  ]
+}
+[REFERRAL] Received FHIR message: notify-add-service-request
+POST /fhir/$process-messages
+[REFERRAL DEBUG] Raw body: {
+  "resourceType": "Bundle",
+  "id": "97fc4722-ba90-4d41-af6d-a0a4b04bf3fa",
+  "meta": {
+    "lastUpdated": "2026-04-17T13:34:14.194-04:00"
+  },
+  "type": "message",
+  "timestamp": "2026-04-17T13:34:14.194-04:00",
+  "entry": [
+    {
+      "fullUrl": "01704b2f-4ea7-45ee-9573-ede54f033e89",
+      "resource": {
+        "resourceType": "MessageHeader",
+        "id": "01704b2f-4ea7-45ee-9573-ede54f033e89",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-MessageHeader|1.0.1"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://ehealthontario.ca/fhir/StructureDefinition/ext-referral-identifier",
+            "valueIdentifier": {
+              "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-ereferral-reference",
+              "value": "4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+            }
+          }
+        ],
+        "eventCoding": {
+          "system": "https://ehealthontario.ca/fhir/CodeSystem/message-event-code",
+          "code": "notify-add-service-request",
+          "display": "notify-add-service-request"
+        },
+        "destination": [
+          {
+            "name": "TRC Cardiology",
+            "endpoint": "https://dev.alembico.com/fhir/$process-messages",
+            "receiver": {
+              "reference": "urn:uuid:6385b3e3-d2b0-4a5e-be7a-a8477c4b192d"
+            }
+          }
+        ],
+        "sender": {
+          "reference": "urn:uuid:b273a1a5-4b72-4ae6-9661-8381f04d1896"
+        },
+        "author": {
+          "reference": "urn:uuid:b273a1a5-4b72-4ae6-9661-8381f04d1896"
+        },
+        "source": {
+          "name": "Ocean",
+          "endpoint": "https://test.cognisantmd.com/svc/fhir/v1/$process-messages"
+        },
+        "reason": {
+          "text": "Updated"
+        },
+        "focus": [
+          {
+            "reference": "urn:uuid:4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:2515befd-b3d8-456f-aa0a-9cd3d884ffa5",
+      "resource": {
+        "resourceType": "Patient",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Patient|1.0.1"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "JHN",
+                  "display": "Jurisdictional health number (Canada)"
+                }
+              ],
+              "text": "Personal Health Number"
+            },
+            "system": "https://fhir.infoway-inforoute.ca/NamingSystem/ca-on-patient-hcn",
+            "value": "1234567890"
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "EMR/EHR Medical Record Number"
+            },
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-external-patient-reference",
+            "value": "patient-1"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "text": "ali shaheryar",
+            "family": "shaheryar",
+            "given": [
+              "ali"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "416-555-1234",
+            "use": "home"
+          },
+          {
+            "system": "phone",
+            "value": "416-555-1234",
+            "use": "mobile"
+          },
+          {
+            "system": "email",
+            "value": "shaheryarali446@gmail.com",
+            "use": "home"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1990-01-15",
+        "deceasedBoolean": false,
+        "address": [
+          {
+            "use": "home",
+            "type": "postal",
+            "line": [
+              "123 Main Street"
+            ],
+            "city": "Toronto",
+            "state": "ON",
+            "postalCode": "M5V 1A1"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:6385b3e3-d2b0-4a5e-be7a-a8477c4b192d",
+      "resource": {
+        "resourceType": "PractitionerRole",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-PractitionerRole|1.0.0"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-referral-target-reference",
+            "value": "trc_specialty_clinic-99497979"
+          },
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-site-number",
+            "value": "2757"
+          }
+        ],
+        "active": true,
+        "specialty": [
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "310161006"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "17561000"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "310036006"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "165092007"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "268400002"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "40701008"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "700241009"
+              }
+            ]
+          }
+        ],
+        "location": [
+          {
+            "reference": "urn:uuid:6a56fe44-3b8a-45ba-ae1e-ca84e7c1d2c9"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:b273a1a5-4b72-4ae6-9661-8381f04d1896",
+      "resource": {
+        "resourceType": "PractitionerRole",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-PractitionerRole|1.0.0"
+          ]
+        },
+        "active": true,
+        "practitioner": {
+          "reference": "urn:uuid:3d2ef22f-ad64-4b66-ab04-b5d2e8142fec"
+        },
+        "code": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "224608005",
+                "display": "Administrator"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fhir.infoway-inforoute.ca/CodeSystem/snomedctcaextension",
+                "code": "224608005",
+                "display": "Administrator"
+              }
+            ]
+          }
+        ],
+        "location": [
+          {
+            "reference": "urn:uuid:ba4fe524-87db-4006-bf4c-98ad4a516d80"
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "fax",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "email",
+            "value": "Shaheryar.Ali@alembico.com",
+            "use": "work"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:3d2ef22f-ad64-4b66-ab04-b5d2e8142fec",
+      "resource": {
+        "resourceType": "Practitioner",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Practitioner|1.0.0"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-practitioner-username",
+            "value": "shaheryar97"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "family": "Ali",
+            "given": [
+              "Shaheryar"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "fax",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "email",
+            "value": "Shaheryar.Ali@alembico.com",
+            "use": "work"
+          }
+        ],
+        "address": [
+          {
+            "use": "work",
+            "type": "both",
+            "line": [
+              "1855 Blakesley"
+            ],
+            "city": "Sa",
+            "state": "CA",
+            "postalCode": "78746"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:ba4fe524-87db-4006-bf4c-98ad4a516d80",
+      "resource": {
+        "resourceType": "Location",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Location|1.0.1"
+          ]
+        },
+        "status": "active",
+        "mode": "instance",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "fax",
+            "value": "650-780-9741",
+            "use": "work"
+          },
+          {
+            "system": "email",
+            "value": "Shaheryar.Ali@alembico.com",
+            "use": "work"
+          }
+        ],
+        "address": {
+          "use": "work",
+          "type": "physical",
+          "line": [
+            "1855 Blakesley"
+          ],
+          "city": "Sa",
+          "state": "CA",
+          "postalCode": "78746"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:6a56fe44-3b8a-45ba-ae1e-ca84e7c1d2c9",
+      "resource": {
+        "resourceType": "Location",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-Location|1.0.1"
+          ]
+        },
+        "status": "active",
+        "mode": "instance",
+        "address": {
+          "use": "work",
+          "type": "physical",
+          "line": [
+            "156 Front St W"
+          ],
+          "city": "Toronto",
+          "state": "ON",
+          "postalCode": "M5J 2L7"
+        },
+        "position": {
+          "longitude": -79.3843002319336,
+          "latitude": 43.64528274536133
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:9f7313af-1a26-48d2-a33c-e9973c17b5d6",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-DocumentReference|1.0.0"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-ereferral-reference",
+            "value": "4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+          }
+        ],
+        "status": "current",
+        "date": "2026-04-17T13:33:57.944-04:00",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "url": "https://test.cognisantmd.com/svc/fhir/v1/ServiceRequest/4d83ddab-e7bc-4e10-a7d0-4c97de8faccc/$letter",
+              "title": "ali shaheryar-alembicoalembico-2026-04-17.pdf",
+              "creation": "2026-04-17T13:33:57-04:00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:4d83ddab-e7bc-4e10-a7d0-4c97de8faccc",
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-ServiceRequest|1.0.1"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-ereferral-reference",
+            "value": "4d83ddab-e7bc-4e10-a7d0-4c97de8faccc"
+          }
+        ],
+        "status": "active",
+        "intent": "proposal",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "310036006",
+                "display": "CARDIOLOGY_SERVICES"
+              }
+            ]
+          }
+        ],
+        "priority": "routine",
+        "subject": {
+          "reference": "urn:uuid:2515befd-b3d8-456f-aa0a-9cd3d884ffa5"
+        },
+        "authoredOn": "2026-04-17T13:33:57-04:00",
+        "requester": {
+          "reference": "urn:uuid:b273a1a5-4b72-4ae6-9661-8381f04d1896"
+        },
+        "performer": [
+          {
+            "reference": "urn:uuid:6385b3e3-d2b0-4a5e-be7a-a8477c4b192d"
+          }
+        ],
+        "supportingInfo": [
+          {
+            "reference": "urn:uuid:9f7313af-1a26-48d2-a33c-e9973c17b5d6"
+          },
+          {
+            "reference": "urn:uuid:a880a297-5d63-435e-a2e8-4d3e890d637c"
+          }
+        ],
+        "note": [
+          {
+            "authorReference": {
+              "reference": "urn:uuid:3d2ef22f-ad64-4b66-ab04-b5d2e8142fec"
+            },
+            "time": "2026-04-17T13:33:57-04:00",
+            "text": "<b>Reason for Referral:</b> Test<br><b>History: </b>Test&nbsp;"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:a880a297-5d63-435e-a2e8-4d3e890d637c",
+      "resource": {
+        "resourceType": "QuestionnaireResponse",
+        "meta": {
+          "profile": [
+            "http://ehealthontario.ca/fhir/StructureDefinition/ca-on-eReferral-profile-QuestionnaireResponse|1.0.0"
+          ]
+        },
+        "identifier": {
+          "system": "https://test.cognisantmd.com/svc/fhir/v1/NamingSystem/id-form-reference",
+          "value": "quickReferral"
+        },
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:2515befd-b3d8-456f-aa0a-9cd3d884ffa5"
+        },
+        "author": {
+          "reference": "urn:uuid:3d2ef22f-ad64-4b66-ab04-b5d2e8142fec"
+        },
+        "item": [
+          {
+            "linkId": "__section"
+          },
+          {
+            "linkId": "s"
+          },
+          {
+            "linkId": "reason_for_referral",
+            "text": "Reason for Referral:"
+          },
+          {
+            "linkId": "rfr",
+            "answer": [
+              {
+                "valueString": "test"
+              }
+            ]
+          },
+          {
+            "linkId": "history",
+            "text": "History:"
+          },
+          {
+            "linkId": "hx",
+            "answer": [
+              {
+                "valueString": "test"
+              }
+            ]
+          },
+          {
+            "linkId": "includeCPP",
+            "text": "Include CPP:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "s__section"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_ncurrent_problems_n",
+            "text": "Current Problems:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "prob"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_npast_medical_histo",
+            "text": "Past Medical History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "pmhx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nfamily_history_n",
+            "text": "Family History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "fhx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nmedications_n",
+            "text": "Medications:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "rx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "allergies",
+            "text": "Allergies:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "allg"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_ntreatments_n",
+            "text": "Treatments:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "tx"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "i_nsocial_history_n",
+            "text": "Social History:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "soc"
+          },
+          {
+            "linkId": "includeLabs",
+            "text": "Include Labs:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "labs2",
+            "text": "Labs:"
+          },
+          {
+            "extension": [
+              {
+                "url": "https://test.cognisantmd.com/svc/fhir/v1/StructureDefinition/ext-ocean-eform-item-visibility",
+                "valueString": "hidden"
+              }
+            ],
+            "linkId": "labs"
+          }
+        ]
+      }
+    }
+  ]
+}
+[REFERRAL] Received FHIR message: notify-add-service-request
+GET /dashboard
+GET /dashboard
+GET /dashboard

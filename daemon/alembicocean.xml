@@ -1,0 +1,11 @@
+﻿<service>
+  <id>AlembicOcean</id>
+  <name>AlembicOcean</name>
+  <description>Alembico OceanMD Integration Server</description>
+  <executable>C:\Program Files\nodejs\node.exe</executable>
+  <argument>C:\sites\alembicoapp\ocean-integration\server.js</argument>
+  <logmode>rotate</logmode>
+  <stoptimeout>15sec</stoptimeout>
+  <env name="NODE_ENV" value="production"/>
+  <workingdirectory>C:\sites\alembicoapp\ocean-integration</workingdirectory>
+</service>
